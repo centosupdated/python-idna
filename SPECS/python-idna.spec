@@ -100,9 +100,9 @@ rm -rf %{srcname}.egg-info
 %endif # with python3
 
 %changelog
-* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 2.5-7
-- Bumping due to problems with modular RPM upgrade path (#1695587)
-- Related: rhbz#1693974
+* Thu Apr 25 2019 Tomas Orsava <torsava@redhat.com> - 2.5-7
+- Bumping due to problems with modular RPM upgrade path
+- Resolves: rhbz#1695587
 
 * Tue Jul 31 2018 Lumír Balhar <lbalhar@redhat.com> - 2.5-6
 - Switch python3 coditions to bcond
